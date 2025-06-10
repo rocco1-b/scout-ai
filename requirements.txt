@@ -1,0 +1,14 @@
+streamlit
+pandas
+numpy
+plotly
+scikit-learn
+google-generativeai
+langchain
+langchain-experimental
+langchain-google-genai
+langchain-community
+faiss-cpu
+pypdf
+beautifulsoup4
+streamlit-option-menu
