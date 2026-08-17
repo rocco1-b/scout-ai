@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>TIRAMISÌ — La casa del Tiramisù en Algirós</title>
-<meta name="description" content="Tiramisù italiano de verdad, café specialty y desayuno listos en menos de 2 minutos. A un paso del campus UPV/UV, Avinguda de Blasco Ibáñez, Valencia.">
+<meta name="description" content="Tiramisù italiano de verdad, café specialty y desayuno listos en menos de 2 minutos. A un paso del campus UPV/UV, Plaza Honduras 9, Valencia.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A4%8E%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -82,13 +82,9 @@
     display:inline-block;transform:rotate(-2deg);
   }
 
-  /* ---------- ISOTIPO (piping bag) ---------- */
-  .isotipo{overflow:visible;}
-  .isotipo .bag{fill:var(--paper);stroke:var(--brown);stroke-width:5;stroke-linejoin:round;stroke-linecap:round;}
-  .isotipo .tip{fill:var(--orange);stroke:var(--brown);stroke-width:5;stroke-linejoin:round;stroke-linecap:round;}
-  .isotipo .tie{fill:none;stroke:var(--brown);stroke-width:4;stroke-linecap:round;}
-  .isotipo .knot{fill:var(--brown);}
-  .isotipo .drip{fill:var(--brown);}
+  /* ---------- BRAND ASSETS (real logo / isotipo) ---------- */
+  .brand-logo{display:block;height:auto;margin:0 auto;}
+  .brand-icon{display:block;height:auto;}
 
   /* ---------- NAV ---------- */
   .nav{
@@ -102,7 +98,7 @@
     height:72px;
   }
   .nav-mark{display:flex;align-items:center;gap:8px;text-decoration:none;}
-  .nav-mark .wordmark{font-size:1.5rem;color:var(--brown);}
+  .nav-mark .brand-logo{height:58px;width:auto;margin:0;}
   .nav-links{display:flex;gap:clamp(14px,3vw,30px);align-items:center;}
   .nav-links a{
     font-family:'Montserrat',sans-serif;font-weight:600;
@@ -166,8 +162,8 @@
     position:relative;display:flex;align-items:center;justify-content:center;
     opacity:0;animation:fadeUp 0.9s ease 0.35s forwards;
   }
-  .hero-visual .isotipo{width:min(340px,80%);animation:floaty 5s ease-in-out infinite;}
-  @media (prefers-reduced-motion: reduce){.hero-visual .isotipo{animation:none;}}
+  .hero-visual .brand-icon{width:min(300px,75%);animation:floaty 5s ease-in-out infinite;}
+  @media (prefers-reduced-motion: reduce){.hero-visual .brand-icon{animation:none;}}
   .hero-badge{
     position:absolute;top:-6%;right:-2%;
     background:var(--brown);color:var(--cream);
@@ -216,9 +212,7 @@
     padding:clamp(28px,5vw,52px);box-shadow:var(--shadow);
   }
   .menu-board-head{text-align:center;margin-bottom:8px;}
-  .menu-board-head .wordmark{font-size:clamp(2rem,5vw,3rem);color:var(--brown);}
-  .menu-board-head .isotipo{width:64px;margin:0 auto 4px;transform:rotate(18deg);}
-  .menu-board-head .tagline-script{display:block;color:var(--brown);font-size:1.4rem;margin-top:2px;}
+  .menu-board-head .brand-logo{height:clamp(110px,16vw,160px);width:auto;margin:0 auto;}
   .menu-grid{
     margin-top:clamp(28px,4vw,44px);
     display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,3vw,32px);
@@ -283,21 +277,64 @@
   @media (max-width:860px){.tarjeta-section .wrap{grid-template-columns:1fr;}}
   .card-mock{
     aspect-ratio:1.58/1;border-radius:22px;
-    background:linear-gradient(135deg,var(--brown) 0%,#6b4527 100%);
-    color:var(--cream);padding:26px;position:relative;overflow:hidden;
-    box-shadow:var(--shadow);
+    background:linear-gradient(135deg,var(--beige) 0%,var(--cream) 100%);
+    color:var(--brown);padding:26px;position:relative;overflow:hidden;
+    box-shadow:var(--shadow);border:2px solid var(--beige);
   }
   .card-mock::after{
     content:"";position:absolute;right:-30px;bottom:-30px;width:160px;height:160px;
-    border-radius:50%;background:rgba(235,158,52,0.22);
+    border-radius:50%;background:rgba(235,98,38,0.12);
   }
-  .card-mock .wordmark{font-size:1.5rem;color:var(--cream);}
+  .card-mock .brand-logo{height:52px;width:auto;margin:0;}
   .card-mock .label{
     font-family:'Montserrat',sans-serif;text-transform:uppercase;
-    letter-spacing:0.14em;font-size:0.72rem;color:var(--amber);margin-top:34px;
+    letter-spacing:0.14em;font-size:0.72rem;color:var(--orange);margin-top:34px;
   }
-  .card-mock .num{font-family:'Baloo 2',cursive;font-size:1.15rem;letter-spacing:0.12em;margin-top:6px;}
-  .card-mock .holder{margin-top:20px;font-size:0.85rem;opacity:0.85;}
+  .card-mock .num{font-family:'Baloo 2',cursive;font-size:1.15rem;letter-spacing:0.12em;margin-top:6px;color:var(--brown);}
+  .card-mock .holder{margin-top:20px;font-size:0.85rem;opacity:0.75;}
+
+  /* ---------- HISTORIA ---------- */
+  .historia{background:var(--paper);}
+  .historia-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:820px;margin:0 auto;}
+  @media (max-width:700px){.historia-grid{grid-template-columns:1fr;}}
+  .historia-card{background:var(--cream);border:2px solid var(--beige);border-radius:18px;padding:26px;text-align:center;}
+  .historia-card .eyebrow{color:var(--brown);opacity:0.55;}
+  .historia-quote{margin-top:10px;font-family:'Baloo 2',cursive;font-size:1.15rem;color:var(--brown);line-height:1.35;}
+  .historia-values{
+    display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:34px auto 0;
+    max-width:820px;
+  }
+  .historia-values span{
+    font-family:'Montserrat',sans-serif;font-weight:600;font-size:0.82rem;color:var(--brown);
+    background:var(--beige);padding:8px 16px;border-radius:999px;
+  }
+
+  /* ---------- TRMS CLUB ---------- */
+  .trms{background:var(--cream);}
+  .trms-tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  @media (max-width:860px){.trms-tiers{grid-template-columns:1fr;max-width:440px;margin-left:auto;margin-right:auto;}}
+  .trms-tier{background:var(--paper);border:2px solid var(--beige);border-radius:20px;padding:26px 22px;}
+  .trms-step{font-family:'Baloo 2',cursive;color:var(--orange);font-size:1.3rem;}
+  .trms-when{font-size:0.82rem;color:var(--brown);opacity:0.7;margin-top:2px;margin-bottom:16px;}
+  .trms-tier ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;}
+  .trms-tier li{font-size:0.92rem;color:var(--ink);padding-left:20px;position:relative;}
+  .trms-tier li::before{content:"❤";color:var(--orange);position:absolute;left:0;font-size:0.7rem;top:4px;}
+  .trms-referral{
+    max-width:640px;margin:36px auto 0;text-align:center;
+    background:var(--beige);border-radius:16px;padding:18px 24px;
+  }
+  .trms-referral p{font-family:'Baloo 2',cursive;color:var(--brown);font-size:1rem;margin:0;line-height:1.4;}
+  .trms-note{text-align:center;margin-top:16px;font-size:0.82rem;color:var(--brown);opacity:0.65;}
+
+  /* ---------- MERCHANDISING ---------- */
+  .merch{background:var(--beige);}
+  .merch-empty{
+    max-width:520px;margin:0 auto;text-align:center;
+    border:2px dashed var(--brown);border-radius:20px;padding:48px 24px;
+    background:var(--paper);
+  }
+  .merch-empty img{opacity:0.55;}
+  .merch-empty p{font-family:'Baloo 2',cursive;color:var(--brown);font-size:1.1rem;margin-top:4px;}
 
   .tarjeta-copy p{margin-top:14px;color:var(--brown);opacity:0.85;font-size:1.05rem;}
   .tarjeta-perks{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px;}
@@ -340,7 +377,6 @@
 
   /* ---------- FINAL CTA ---------- */
   .final-cta{background:var(--cream);text-align:center;}
-  .final-cta .wordmark{font-size:clamp(1.6rem,4vw,2.2rem);color:var(--brown);display:block;margin-bottom:10px;}
   .final-cta h2{font-size:clamp(2rem,5vw,3rem);}
   .final-cta p{margin-top:12px;font-size:1.05rem;color:var(--brown);opacity:0.85;}
   .final-cta .hero-ctas{justify-content:center;margin-top:30px;opacity:1;animation:none;}
@@ -370,18 +406,12 @@
 <nav class="nav">
   <div class="wrap">
     <a class="nav-mark" href="#top">
-      <svg class="isotipo" viewBox="0 0 100 100" width="30" height="30" aria-hidden="true">
-        <circle class="knot" cx="20" cy="24" r="3.2"/>
-        <path class="tie" d="M20 24 C10 20 4 12 10 4 M20 24 C16 14 24 6 34 4"/>
-        <path class="bag" d="M20 26 Q35 12 50 14 Q85 30 90 66 L82 78 Q45 66 20 26 Z"/>
-        <path class="tip" d="M90 66 L82 78 L72 68 Z"/>
-        <ellipse class="drip" cx="90" cy="90" rx="6" ry="4.5" transform="rotate(20 90 90)"/>
-      </svg>
-      <span class="wordmark"><span>T</span><span>I</span><span>R</span><span>A</span><span>M</span><span>I</span><span>S</span><span>Ì</span></span>
+      <img class="brand-logo" src="assets/logo.png" alt="TIRAMISÌ — Tradizione italiana">
     </a>
     <div class="nav-links">
+      <a href="#historia">Historia</a>
       <a href="#menu">Menú</a>
-      <a href="#mystery">Mystery Box</a>
+      <a href="#trms">TRMS Club</a>
       <a href="#tarjeta">Tarjeta</a>
       <a href="#donde">Dónde estamos</a>
     </div>
@@ -403,13 +433,7 @@
     </div>
     <div class="hero-visual">
       <div class="hero-badge">Hecho<br>cada día</div>
-      <svg class="isotipo" viewBox="0 0 100 100" aria-hidden="true">
-        <circle class="knot" cx="20" cy="24" r="3.2"/>
-        <path class="tie" d="M20 24 C10 20 4 12 10 4 M20 24 C16 14 24 6 34 4"/>
-        <path class="bag" d="M20 26 Q35 12 50 14 Q85 30 90 66 L82 78 Q45 66 20 26 Z"/>
-        <path class="tip" d="M90 66 L82 78 L72 68 Z"/>
-        <ellipse class="drip" cx="90" cy="90" rx="6" ry="4.5" transform="rotate(20 90 90)"/>
-      </svg>
+      <img class="brand-icon" src="assets/isotipo.png" alt="" aria-hidden="true">
     </div>
   </div>
 </header>
@@ -467,18 +491,34 @@
   </div>
 </section>
 
+<section class="historia" id="historia">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Nuestra historia</p>
+      <h2>No creamos una pastelería. Creamos una categoría.</h2>
+      <p>TiramiSÌ no es una pastelería. No es una heladería. No es un bar. Es la primera marca que pone el tiramisù en el centro de todo — como Five Guys con la hamburguesa, como Starbucks con el café, como Cinnabon con los cinnamon rolls. Nosotros lo hacemos con el tiramisù.</p>
+    </div>
+    <div class="historia-grid">
+      <div class="historia-card reveal">
+        <p class="eyebrow">Misión</p>
+        <p class="historia-quote">Llevar el tiramisù italiano a todas partes, reinventándolo sin traicionar su tradición.</p>
+      </div>
+      <div class="historia-card reveal">
+        <p class="eyebrow">Visión</p>
+        <p class="historia-quote">Convertirnos en la marca de tiramisù más conocida de Europa.</p>
+      </div>
+    </div>
+    <div class="historia-values reveal">
+      <span>Tradición italiana</span><span>Calidad absoluta</span><span>Simplicidad</span><span>Honestidad</span><span>Felicidad</span><span>Compartir</span>
+    </div>
+  </div>
+</section>
+
 <section class="menu-section" id="menu">
   <div class="wrap">
     <div class="menu-board reveal">
       <div class="menu-board-head">
-        <svg class="isotipo" viewBox="0 0 100 100" aria-hidden="true">
-          <path class="tie" d="M28 34 L20 26 M28 34 L18 34 M28 34 L22 42"/>
-          <path class="bag" d="M30 32 C24 26 24 18 32 14 C40 10 48 16 50 24 L78 62 L66 74 Z"/>
-          <path class="tip" d="M62 66 L78 62 L66 74 Z"/>
-          <ellipse class="drip" cx="70" cy="82" rx="7" ry="5"/>
-        </svg>
-        <span class="wordmark"><span>T</span><span>I</span><span>R</span><span>A</span><span>M</span><span>I</span><span>S</span><span>Ì</span></span>
-        <span class="tagline-script">Tradizione italiana</span>
+        <img class="brand-logo" src="assets/logo.png" alt="TIRAMISÌ — Tradizione italiana">
       </div>
       <div class="menu-grid">
         <div class="menu-col">
@@ -563,7 +603,7 @@
 <section class="tarjeta-section" id="tarjeta">
   <div class="wrap">
     <div class="card-mock reveal">
-      <span class="wordmark">T<span>I</span><span>R</span><span>A</span><span>M</span><span>I</span><span>S</span><span>Ì</span></span>
+      <img class="brand-logo" src="assets/logo.png" alt="TIRAMISÌ">
       <p class="label">Tarjeta del placer recurrente</p>
       <p class="num">•••• •••• •••• 10</p>
       <p class="holder">Válida todo el curso académico</p>
@@ -581,14 +621,73 @@
   </div>
 </section>
 
+<section class="trms" id="trms">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Tu sitio dentro de TiramiSÌ</p>
+      <h2>Aquí eres de la familia.</h2>
+      <p>TRMS es la comunidad de quien vuelve. No es una tarjeta de fidelidad — es una familia que crece un socio a la vez.</p>
+    </div>
+    <div class="trms-tiers">
+      <div class="trms-tier reveal">
+        <p class="trms-step">Invitado</p>
+        <p class="trms-when">Desde tu primera compra</p>
+        <ul>
+          <li>Acceso al canal del club en Instagram</li>
+          <li>Voto para el sabor de la semana</li>
+        </ul>
+      </div>
+      <div class="trms-tier reveal">
+        <p class="trms-step">De la familia</p>
+        <p class="trms-when">Después de 8 sellos — un mes de ritual diario</p>
+        <ul>
+          <li>Un tiramisù de regalo el día de tu cumpleaños</li>
+          <li>El sabor de la semana en primicia, 24–48 horas antes que el público</li>
+          <li>Ventaja especial en las semanas de examen</li>
+        </ul>
+      </div>
+      <div class="trms-tier reveal">
+        <p class="trms-step">De casa</p>
+        <p class="trms-when">Después de 20 sellos, o un curso académico entero como socio</p>
+        <ul>
+          <li>Tu nombre entre los socios históricos, en el local</li>
+          <li>Ventaja especial en los meses tranquilos (julio–septiembre)</li>
+          <li>Contenido &ldquo;detrás de cámaras&rdquo; del obrador, en primicia</li>
+        </ul>
+      </div>
+    </div>
+    <div class="trms-referral reveal">
+      <p>❤ Trae a un socio: quien trae a alguien que aún no conoce TRMS recibe una ventaja — y lo mismo vale para quien llega.</p>
+    </div>
+    <div class="hero-ctas" style="justify-content:center;margin-top:34px;opacity:1;animation:none;">
+      <a class="btn btn-primary" href="https://www.instagram.com/tiramisi_valencia/" target="_blank" rel="noopener">Entra en el TRMS Club</a>
+    </div>
+    <p class="trms-note reveal">Los sellos y las ventajas se activan directamente en el local, desde tu primera compra.</p>
+  </div>
+</section>
+
+<section class="merch" id="merch">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Próximamente</p>
+      <h2>Merchandising TiramiSÌ</h2>
+      <p>Estamos preparando algo especial para llevar el amor por el tiramisù más allá del plato.</p>
+    </div>
+    <div class="merch-empty reveal">
+      <img class="brand-icon" src="assets/isotipo.png" alt="" aria-hidden="true" style="height:64px;margin:0 auto 16px;">
+      <p>Muy pronto, aquí.</p>
+    </div>
+  </div>
+</section>
+
 <section class="location" id="donde">
   <div class="wrap">
     <div class="reveal">
       <p class="eyebrow">Dónde estamos</p>
-      <h2>Te esperamos en Blasco Ibáñez</h2>
-      <p>En el corazón comercial de Algirós, a un paso de los accesos a los campus UPV y Universitat de València.</p>
+      <h2>Te esperamos en Plaza Honduras</h2>
+      <p>En el barrio de Algirós, a un paso de los accesos a los campus UPV y Universitat de València.</p>
       <ul class="loc-list">
-        <li><span class="tag">Dirección</span> Avinguda de Blasco Ibáñez, Algirós, Valencia</li>
+        <li><span class="tag">Dirección</span> Plaza Honduras, 9, Algirós, Valencia</li>
         <li><span class="tag">Horario</span> Todos los días, 7:30 – 21:00</li>
         <li><span class="tag">A pie</span> ~5 minutos desde los accesos UPV / UV</li>
       </ul>
@@ -600,7 +699,7 @@
       <div class="map-pin"><span>❤</span></div>
       <div>
         <p class="campus">Algirós, Valencia</p>
-        <p class="addr">Avinguda de Blasco Ibáñez</p>
+        <p class="addr">Plaza Honduras, 9</p>
       </div>
     </div>
   </div>
@@ -608,7 +707,7 @@
 
 <section class="final-cta">
   <div class="wrap reveal">
-    <span class="wordmark"><span>T</span><span>I</span><span>R</span><span>A</span><span>M</span><span>I</span><span>S</span><span>Ì</span></span>
+    <img class="brand-logo" src="assets/logo.png" alt="TIRAMISÌ" style="height:clamp(64px,10vw,96px);margin:0 auto 14px;">
     <h2>&ldquo;Tenemos que ir a TiramiSÌ.&rdquo;</h2>
     <p>Así es como queremos que nos recuerden. Empieza tú.</p>
     <div class="hero-ctas">
@@ -621,19 +720,22 @@
 <footer>
   <div class="wrap">
     <div class="foot-brand">
+      <img class="brand-icon" src="assets/isotipo.png" alt="" aria-hidden="true" style="height:36px;margin-bottom:10px;">
       <span class="wordmark"><span>T</span><span>I</span><span>R</span><span>A</span><span>M</span><span>I</span><span>S</span><span>Ì</span></span>
       <p class="foot-payoff">We ❤ Tiramisù</p>
     </div>
     <div class="foot-links">
+      <a href="#historia">Historia</a>
       <a href="#menu">Menú</a>
-      <a href="#mystery">Mystery Box</a>
+      <a href="#trms">TRMS Club</a>
       <a href="#tarjeta">Tarjeta</a>
+      <a href="#merch">Merchandising</a>
       <a href="#donde">Dónde estamos</a>
       <a href="#top">Volver arriba</a>
     </div>
   </div>
   <div class="wrap foot-bottom">
-    <span>Avinguda de Blasco Ibáñez, Algirós, Valencia</span>
+    <span>Plaza Honduras, 9, Algirós, Valencia</span>
     <span>© 2026 TiramiSÌ</span>
   </div>
 </footer>
