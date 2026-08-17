@@ -1,30 +1,27 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TIRAMISÌ — La casa del Tiramisù ad Algirós</title>
-<meta name="description" content="Vero tiramisù italiano, caffè specialty e colazione pronti in meno di 2 minuti. A due passi dal campus UPV/UV, Avinguda de Blasco Ibáñez, Valencia.">
+<title>TIRAMISÌ — La casa del Tiramisù en Algirós</title>
+<meta name="description" content="Tiramisù italiano de verdad, café specialty y desayuno listos en menos de 2 minutos. A un paso del campus UPV/UV, Avinguda de Blasco Ibáñez, Valencia.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A4%8E%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Manrope:wght@400;500;600;700;800&family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js');</script>
 <style>
   :root{
-    --espresso:#241512;
-    --espresso-2:#331f19;
-    --mascarpone:#FBF3E7;
-    --mascarpone-2:#F2E3CE;
-    --cocoa:#4A2E20;
-    --cocoa-soft:#6b4a3a;
-    --biscotto:#E8B85C;
-    --aperol:#F2542D;
-    --aperol-dark:#c73f1e;
-    --marsala:#7A2333;
-    --line-dark:rgba(251,243,231,0.16);
-    --line-light:rgba(74,46,32,0.14);
-    --shadow:0 18px 40px rgba(36,21,18,0.16);
+    --brown:#5A331F;
+    --brown-2:#432712;
+    --orange:#EB6226;
+    --orange-dark:#cf4f18;
+    --amber:#EB9E34;
+    --cream:#F3EBDE;
+    --beige:#ECDAA7;
+    --paper:#FBF6EC;
+    --ink:#3E2415;
+    --shadow:0 18px 40px rgba(90,51,31,0.18);
     --maxw:1180px;
   }
 
@@ -32,11 +29,12 @@
   html{scroll-behavior:smooth;}
   body{
     margin:0;
-    background:var(--mascarpone);
-    color:var(--cocoa);
-    font-family:'Manrope',sans-serif;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:'Montserrat',sans-serif;
+    font-weight:400;
     font-size:16px;
-    line-height:1.55;
+    line-height:1.6;
     -webkit-font-smoothing:antialiased;
   }
   img,svg{display:block;max-width:100%;}
@@ -44,334 +42,320 @@
   .wrap{max-width:var(--maxw);margin:0 auto;padding:0 clamp(20px,5vw,56px);}
 
   h1,h2,h3{
-    font-family:'Fraunces',serif;
-    font-weight:600;
+    font-family:'Baloo 2',cursive;
+    font-weight:700;
     margin:0;
-    letter-spacing:-0.01em;
+    color:var(--brown);
+    line-height:1.06;
   }
   .eyebrow{
-    font-family:'Barlow Condensed',sans-serif;
+    font-family:'Montserrat',sans-serif;
     text-transform:uppercase;
-    letter-spacing:0.18em;
+    letter-spacing:0.16em;
     font-weight:700;
-    font-size:0.8rem;
+    font-size:0.78rem;
+    color:var(--orange);
   }
-  .heart{color:var(--aperol);}
+  .script{
+    font-family:'Caveat',cursive;
+    font-weight:700;
+  }
 
-  :focus-visible{outline:3px solid var(--aperol);outline-offset:3px;}
+  :focus-visible{outline:3px solid var(--orange);outline-offset:3px;}
 
   @media (prefers-reduced-motion: reduce){
     *{animation-duration:0.001ms !important;animation-iteration-count:1 !important;transition-duration:0.001ms !important;scroll-behavior:auto !important;}
   }
 
+  /* ---------- WORDMARK ---------- */
+  .wordmark{
+    display:inline-flex;font-family:'Baloo 2',cursive;font-weight:800;
+    letter-spacing:0.01em;
+  }
+  .wordmark span{display:inline-block;}
+  .wordmark span:nth-child(odd){transform:translateY(-0.03em) rotate(-2deg);}
+  .wordmark span:nth-child(even){transform:translateY(0.05em) rotate(2deg);}
+  .wordmark span:nth-child(3n){transform:translateY(-0.06em) rotate(3deg);}
+
+  .tagline-script{
+    font-family:'Caveat',cursive;font-weight:600;font-size:1.1em;
+    display:inline-block;transform:rotate(-2deg);
+  }
+
+  /* ---------- ISOTIPO (piping bag) ---------- */
+  .isotipo{overflow:visible;}
+  .isotipo .bag{fill:var(--paper);stroke:var(--brown);stroke-width:5;stroke-linejoin:round;stroke-linecap:round;}
+  .isotipo .tip{fill:var(--orange);stroke:var(--brown);stroke-width:5;stroke-linejoin:round;stroke-linecap:round;}
+  .isotipo .tie{fill:none;stroke:var(--brown);stroke-width:4;stroke-linecap:round;}
+  .isotipo .knot{fill:var(--brown);}
+  .isotipo .drip{fill:var(--brown);}
+
   /* ---------- NAV ---------- */
   .nav{
     position:sticky;top:0;z-index:50;
-    background:rgba(36,21,18,0.92);
-    backdrop-filter:blur(8px);
-    border-bottom:1px solid var(--line-dark);
+    background:rgba(243,235,222,0.94);
+    backdrop-filter:blur(6px);
+    border-bottom:2px solid var(--beige);
   }
   .nav .wrap{
     display:flex;align-items:center;justify-content:space-between;
-    height:68px;color:var(--mascarpone);
+    height:72px;
   }
-  .nav-mark{
-    font-family:'Fraunces',serif;font-weight:700;font-size:1.35rem;
-    letter-spacing:0.01em;color:var(--mascarpone);text-decoration:none;
-    display:flex;align-items:center;gap:8px;
-  }
-  .nav-links{display:flex;gap:clamp(14px,3vw,32px);align-items:center;}
+  .nav-mark{display:flex;align-items:center;gap:8px;text-decoration:none;}
+  .nav-mark .wordmark{font-size:1.5rem;color:var(--brown);}
+  .nav-links{display:flex;gap:clamp(14px,3vw,30px);align-items:center;}
   .nav-links a{
-    font-family:'Barlow Condensed',sans-serif;
-    text-transform:uppercase;letter-spacing:0.1em;font-weight:600;
-    font-size:0.85rem;text-decoration:none;color:var(--mascarpone);opacity:0.85;
+    font-family:'Montserrat',sans-serif;font-weight:600;
+    font-size:0.9rem;text-decoration:none;color:var(--brown);opacity:0.8;
   }
-  .nav-links a:hover{opacity:1;color:var(--biscotto);}
-  .nav-cta{
-    display:inline-block;background:var(--aperol);color:#fff;
-    padding:9px 18px;border-radius:999px;font-weight:700;
-    font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;
-    letter-spacing:0.08em;font-size:0.82rem;text-decoration:none;
-    transition:background 0.2s ease, transform 0.2s ease;
+  .nav-links a:hover{opacity:1;color:var(--orange);}
+  @media (max-width:760px){.nav-links{display:none;}}
+
+  /* ---------- BUTTONS ---------- */
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:14px 28px;border-radius:999px;font-weight:700;
+    font-family:'Montserrat',sans-serif;
+    font-size:0.95rem;text-decoration:none;
+    border:2px solid transparent;transition:transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    cursor:pointer;
   }
-  .nav-cta:hover{background:var(--aperol-dark);transform:translateY(-1px);}
-  .nav-mobile-hide{display:flex;}
-  @media (max-width:720px){
-    .nav-links{display:none;}
-    .nav-cta{padding:8px 14px;font-size:0.76rem;}
-  }
+  .btn-primary{background:var(--orange);color:#fff;box-shadow:0 10px 24px rgba(235,98,38,0.35);}
+  .btn-primary:hover{background:var(--orange-dark);transform:translateY(-2px);}
+  .btn-ghost{border-color:var(--brown);color:var(--brown);background:transparent;}
+  .btn-ghost:hover{background:var(--brown);color:var(--cream);transform:translateY(-2px);}
+  .btn-ghost.on-dark{border-color:rgba(251,246,236,0.7);color:var(--paper);}
+  .btn-ghost.on-dark:hover{background:var(--paper);color:var(--brown);}
+  .btn-sm{padding:8px 16px;font-size:0.78rem;}
 
   /* ---------- HERO ---------- */
   .hero{
-    position:relative;
-    background:radial-gradient(ellipse at 20% -10%, #3a2419 0%, var(--espresso) 55%) ;
-    color:var(--mascarpone);
-    overflow:hidden;
-    padding:clamp(64px,10vw,120px) 0 clamp(56px,8vw,96px);
+    position:relative;overflow:hidden;
+    padding:clamp(48px,8vw,88px) 0 clamp(48px,7vw,72px);
   }
   .hero::before{
-    content:"";position:absolute;inset:0;
-    background-image:radial-gradient(rgba(251,243,231,0.07) 1.4px, transparent 1.4px);
-    background-size:22px 22px;
-    opacity:0.5;
-    pointer-events:none;
+    content:"";position:absolute;inset:0;z-index:0;
+    background-image:radial-gradient(rgba(90,51,31,0.05) 1.6px, transparent 1.6px);
+    background-size:26px 26px;
   }
-  .hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr 0.85fr;gap:clamp(28px,5vw,64px);align-items:center;}
+  .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr 0.9fr;gap:clamp(24px,5vw,56px);align-items:center;}
   @media (max-width:900px){.hero .wrap{grid-template-columns:1fr;}}
 
-  .hero-eyebrow{color:var(--biscotto);margin-bottom:18px;opacity:0;animation:fadeUp 0.7s ease 0.05s forwards;}
+  .hero-eyebrow{margin-bottom:16px;opacity:0;animation:fadeUp 0.7s ease 0.05s forwards;}
   .hero h1{
-    font-size:clamp(2.4rem,5.4vw,4.4rem);
-    line-height:1.04;
-    font-style:italic;
-    font-weight:560;
-    opacity:0;animation:fadeUp 0.8s ease 0.18s forwards;
-  }
-  .hero h1 .accent{position:relative;font-style:italic;white-space:nowrap;}
-  .hero h1 .accent svg{
-    position:absolute;left:0;bottom:-0.14em;width:100%;height:0.3em;
-    stroke:var(--aperol);stroke-width:5;fill:none;stroke-linecap:round;
-    stroke-dasharray:340;stroke-dashoffset:340;
-    animation:draw 1.1s ease 0.9s forwards;
+    font-size:clamp(2.1rem,5vw,3.6rem);
+    opacity:0;animation:fadeUp 0.8s ease 0.15s forwards;
   }
   .hero .payoff{
-    font-family:'Barlow Condensed',sans-serif;
-    text-transform:uppercase;letter-spacing:0.14em;font-weight:600;
-    color:var(--biscotto);font-size:1rem;margin-top:22px;
-    opacity:0;animation:fadeUp 0.7s ease 0.35s forwards;
+    margin-top:14px;font-size:2rem;color:var(--orange);
+    opacity:0;animation:fadeUp 0.7s ease 0.32s forwards;
   }
   .hero p.sub{
-    margin-top:20px;font-size:clamp(1.02rem,1.6vw,1.18rem);
-    color:rgba(251,243,231,0.86);max-width:46ch;
-    opacity:0;animation:fadeUp 0.7s ease 0.45s forwards;
+    margin-top:18px;font-size:clamp(1rem,1.5vw,1.12rem);
+    color:var(--brown);opacity:0.85;max-width:48ch;
+    opacity:0;animation:fadeUp 0.7s ease 0.42s forwards;
   }
-  .hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px;
-    opacity:0;animation:fadeUp 0.7s ease 0.58s forwards;}
-  .btn{
-    display:inline-flex;align-items:center;gap:8px;
-    padding:14px 26px;border-radius:999px;font-weight:700;
-    font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;
-    letter-spacing:0.06em;font-size:0.95rem;text-decoration:none;
-    border:2px solid transparent;transition:transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
-    cursor:pointer;
-  }
-  .btn-primary{background:var(--aperol);color:#fff;}
-  .btn-primary:hover{background:var(--aperol-dark);transform:translateY(-2px);}
-  .btn-ghost{border-color:rgba(251,243,231,0.5);color:var(--mascarpone);background:transparent;}
-  .btn-ghost:hover{border-color:var(--biscotto);color:var(--biscotto);transform:translateY(-2px);}
+  .hero .sub{opacity:0.85;}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px;
+    opacity:0;animation:fadeUp 0.7s ease 0.55s forwards;}
 
   @keyframes fadeUp{from{opacity:0;transform:translateY(14px);}to{opacity:1;transform:translateY(0);}}
-  @keyframes draw{to{stroke-dashoffset:0;}}
+  @keyframes floaty{0%,100%{transform:translateY(0) rotate(-8deg);}50%{transform:translateY(-10px) rotate(-8deg);}}
 
   .hero-visual{
-    position:relative;aspect-ratio:1/1.05;border-radius:28px;
-    background:linear-gradient(160deg,#3a2419,#1c110d);
-    border:1px solid var(--line-dark);
-    display:flex;align-items:center;justify-content:center;
-    opacity:0;animation:fadeUp 0.9s ease 0.4s forwards;
+    position:relative;display:flex;align-items:center;justify-content:center;
+    opacity:0;animation:fadeUp 0.9s ease 0.35s forwards;
   }
-  .hero-visual .cup{
-    width:62%;text-align:center;
-  }
-  .stamp{
-    position:absolute;top:-14px;right:-14px;
-    width:104px;height:104px;border-radius:50%;
-    background:var(--biscotto);color:var(--espresso);
-    display:flex;align-items:center;justify-content:center;
-    text-align:center;font-family:'Barlow Condensed',sans-serif;
-    font-weight:700;text-transform:uppercase;letter-spacing:0.05em;
-    font-size:0.72rem;line-height:1.15;
-    transform:rotate(9deg);
-    box-shadow:var(--shadow);
+  .hero-visual .isotipo{width:min(340px,80%);animation:floaty 5s ease-in-out infinite;}
+  @media (prefers-reduced-motion: reduce){.hero-visual .isotipo{animation:none;}}
+  .hero-badge{
+    position:absolute;top:-6%;right:-2%;
+    background:var(--brown);color:var(--cream);
+    border-radius:50%;width:98px;height:98px;
+    display:flex;align-items:center;justify-content:center;text-align:center;
+    font-family:'Baloo 2',cursive;font-weight:700;font-size:0.78rem;line-height:1.15;
+    transform:rotate(-8deg);box-shadow:var(--shadow);
   }
 
-  /* ---------- TICKER ---------- */
-  .ticker-band{
-    background:var(--biscotto);color:var(--espresso);
-    overflow:hidden;white-space:nowrap;border-top:1px solid var(--line-dark);border-bottom:1px solid rgba(36,21,18,0.15);
+  /* ---------- VALUE STRIP ---------- */
+  .value-strip{background:var(--beige);border-top:2px solid var(--brown);border-bottom:2px solid var(--brown);}
+  .value-strip .wrap{
+    display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(20px,4vw,48px);
+    padding:18px 0;
   }
-  .ticker-track{
-    display:inline-flex;gap:0;
-    animation:scroll 32s linear infinite;
-    padding:12px 0;
+  .value-item{
+    display:flex;align-items:center;gap:10px;
+    font-family:'Montserrat',sans-serif;font-weight:700;text-transform:uppercase;
+    letter-spacing:0.06em;font-size:0.78rem;color:var(--brown);
   }
-  @keyframes scroll{from{transform:translateX(0);}to{transform:translateX(-50%);}}
-  .ticker-item{
-    font-family:'Barlow Condensed',sans-serif;font-weight:600;
-    font-size:1rem;letter-spacing:0.01em;padding:0 28px;
-    display:inline-flex;align-items:center;gap:28px;
-  }
-  .ticker-item::after{content:"❤";color:var(--aperol);font-size:0.8rem;}
+  .value-item svg{width:20px;height:20px;flex:none;}
 
   /* ---------- SECTION SHARED ---------- */
-  section{padding:clamp(64px,9vw,112px) 0;}
-  .section-head{max-width:640px;margin-bottom:clamp(36px,6vw,56px);}
-  .section-head .eyebrow{color:var(--aperol);margin-bottom:10px;}
-  .section-head h2{font-size:clamp(1.9rem,3.6vw,2.8rem);font-style:italic;}
-  .section-head p{margin-top:14px;color:var(--cocoa-soft);font-size:1.05rem;}
+  section{padding:clamp(60px,8vw,104px) 0;}
+  .section-head{max-width:640px;margin:0 auto clamp(36px,6vw,52px);text-align:center;}
+  .section-head .eyebrow{display:block;margin-bottom:10px;}
+  .section-head h2{font-size:clamp(1.8rem,3.4vw,2.6rem);}
+  .section-head p{margin-top:14px;color:var(--brown);opacity:0.8;font-size:1.05rem;}
 
   /* ---------- PILLARS ---------- */
-  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
-  @media (max-width:860px){.pillars{grid-template-columns:1fr;}}
+  .pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}
+  @media (max-width:920px){.pillars{grid-template-columns:1fr 1fr;}}
+  @media (max-width:560px){.pillars{grid-template-columns:1fr;}}
   .pillar{
-    background:var(--mascarpone-2);border-radius:20px;padding:32px 28px;
-    border:1px solid var(--line-light);
+    background:var(--paper);border-radius:20px;padding:28px 22px;
+    border:2px solid var(--beige);text-align:center;
   }
-  .pillar .num{
-    font-family:'Barlow Condensed',sans-serif;font-weight:700;color:var(--aperol);
-    font-size:0.85rem;letter-spacing:0.12em;
-  }
-  .pillar h3{font-size:1.35rem;font-style:italic;margin-top:10px;}
-  .pillar p{margin-top:10px;color:var(--cocoa-soft);font-size:0.98rem;}
+  .pillar .picon{width:44px;height:44px;margin:0 auto 14px;color:var(--orange);}
+  .pillar h3{font-size:1.2rem;}
+  .pillar p{margin-top:8px;color:var(--brown);opacity:0.82;font-size:0.92rem;}
 
-  /* ---------- MENU / TICKETS ---------- */
-  .menu-section{background:var(--espresso);color:var(--mascarpone);}
-  .menu-section .section-head p{color:rgba(251,243,231,0.75);}
-  .menu-section .section-head .eyebrow{color:var(--biscotto);}
-  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
-  @media (max-width:900px){.tiers{grid-template-columns:1fr;max-width:420px;margin:0 auto;}}
-
-  .ticket{
-    position:relative;background:var(--mascarpone);color:var(--cocoa);
-    border-radius:18px;padding:30px 26px 26px;
-    box-shadow:var(--shadow);
-    transition:transform 0.25s ease, box-shadow 0.25s ease;
+  /* ---------- MENU ---------- */
+  .menu-section{background:var(--beige);}
+  .menu-board{
+    background:var(--paper);border-radius:26px;border:3px solid var(--brown);
+    padding:clamp(28px,5vw,52px);box-shadow:var(--shadow);
   }
-  .ticket:hover{transform:rotate(-1deg) translateY(-6px);box-shadow:0 26px 50px rgba(0,0,0,0.35);}
-  .ticket::before,.ticket::after{
-    content:"";position:absolute;left:0;right:0;height:14px;
-    background-image:radial-gradient(circle 7px, var(--espresso) 7px, transparent 7.5px);
-    background-repeat:repeat-x;background-position:-7px center;background-size:28px 14px;
+  .menu-board-head{text-align:center;margin-bottom:8px;}
+  .menu-board-head .wordmark{font-size:clamp(2rem,5vw,3rem);color:var(--brown);}
+  .menu-board-head .isotipo{width:64px;margin:0 auto 4px;transform:rotate(18deg);}
+  .menu-board-head .tagline-script{display:block;color:var(--brown);font-size:1.4rem;margin-top:2px;}
+  .menu-grid{
+    margin-top:clamp(28px,4vw,44px);
+    display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,3vw,32px);
   }
-  .ticket::before{top:-7px;}
-  .ticket::after{bottom:-7px;}
-  .ticket .tier-num{
-    font-family:'Barlow Condensed',sans-serif;font-weight:700;
-    color:var(--aperol);font-size:0.85rem;letter-spacing:0.14em;
+  @media (max-width:980px){.menu-grid{grid-template-columns:1fr 1fr;}}
+  @media (max-width:560px){.menu-grid{grid-template-columns:1fr;}}
+  .menu-col h4{
+    font-family:'Baloo 2',cursive;color:var(--orange);font-size:1.15rem;
+    text-align:center;margin:0 0 4px;
   }
-  .ticket h3{font-size:1.5rem;font-style:italic;margin-top:6px;}
-  .ticket .price{
-    font-family:'Barlow Condensed',sans-serif;font-weight:700;
-    font-size:1.6rem;color:var(--marsala);margin-top:10px;
-    transform:rotate(-2deg);display:inline-block;
+  .menu-col .col-rule{width:36px;height:3px;background:var(--orange);margin:0 auto 16px;border-radius:2px;}
+  .menu-line{
+    display:flex;align-items:baseline;gap:6px;font-size:0.94rem;color:var(--brown);
+    margin-bottom:10px;
   }
-  .ticket .includes{
-    margin:16px 0 0;padding-top:14px;border-top:1px dashed var(--line-light);
-    font-size:0.94rem;color:var(--cocoa-soft);
+  .menu-line .name{white-space:nowrap;}
+  .menu-line .dots{flex:1;border-bottom:2px dotted var(--brown);opacity:0.5;transform:translateY(-4px);}
+  .menu-line .price{font-weight:700;white-space:nowrap;}
+  .menu-note{
+    margin-top:16px;text-align:center;font-size:0.84rem;color:var(--brown);opacity:0.75;
   }
-  .ticket .why{margin-top:14px;font-size:0.92rem;font-style:italic;color:var(--cocoa);}
+  .mystery-card{
+    text-align:center;background:transparent;
+  }
+  .mystery-box-icon{width:88px;margin:0 auto 12px;}
+  .mystery-card .lead{font-family:'Baloo 2',cursive;color:var(--brown);font-size:1rem;line-height:1.25;margin:6px 0;}
+  .mystery-card .hint{font-size:0.85rem;color:var(--brown);opacity:0.75;margin-bottom:10px;}
+  .special-card{
+    border:2px dashed var(--orange);border-radius:16px;padding:18px 14px;text-align:center;
+  }
+  .special-card .price-big{
+    font-family:'Baloo 2',cursive;color:var(--orange);font-size:2.4rem;margin-top:8px;
+  }
+  .special-card .price-cap{font-size:0.72rem;letter-spacing:0.1em;color:var(--brown);opacity:0.7;text-transform:uppercase;}
 
   /* ---------- MANIFESTO ---------- */
-  .manifesto{background:var(--marsala);color:var(--mascarpone);text-align:center;}
-  .manifesto .wrap{max-width:840px;}
-  .manifesto h2{
-    font-size:clamp(2rem,5vw,3.4rem);font-style:italic;line-height:1.15;
+  .manifesto{background:var(--brown);color:var(--paper);text-align:center;}
+  .manifesto .wrap{max-width:820px;}
+  .manifesto .eyebrow{color:var(--amber);}
+  .manifesto h2{color:var(--paper);font-size:clamp(1.8rem,4.4vw,2.8rem);line-height:1.2;}
+  .journey{
+    margin-top:48px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px;
   }
-  .manifesto h2 .light{opacity:0.55;font-weight:400;}
-  .manifesto p.lead{margin-top:20px;font-size:1.08rem;color:rgba(251,243,231,0.85);}
+  .journey .step{
+    font-family:'Baloo 2',cursive;font-size:1.1rem;color:var(--paper);
+    background:rgba(251,246,236,0.08);border:1px solid rgba(251,246,236,0.25);
+    padding:14px 22px;border-radius:16px;
+  }
+  .journey .arrow{color:var(--amber);font-size:1.4rem;}
+  @media (max-width:640px){.journey{flex-direction:column;}.journey .arrow{transform:rotate(90deg);}}
 
-  .compare{
-    margin-top:48px;display:grid;grid-template-columns:1fr 1fr 1fr;
-    text-align:left;border-top:1px solid rgba(251,243,231,0.25);
-  }
-  .compare .row{display:contents;}
-  .compare .cell{padding:16px 14px;border-bottom:1px solid rgba(251,243,231,0.18);font-size:0.94rem;}
-  .compare .head{
-    font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;
-    letter-spacing:0.08em;font-weight:700;font-size:0.78rem;color:var(--biscotto);
-  }
-  .compare .them{color:rgba(251,243,231,0.65);}
-  .compare .us{color:#fff;font-weight:600;}
-  @media (max-width:700px){
-    .compare{grid-template-columns:1fr;}
-    .compare .cell.head:not(:first-child){margin-top:10px;}
-  }
+  /* ---------- FOMO ---------- */
+  .fomo{background:var(--orange);color:#fff;text-align:center;}
+  .fomo h2{color:#fff;font-size:clamp(2rem,5vw,3.1rem);}
+  .fomo p{margin-top:14px;font-size:1.08rem;color:rgba(255,255,255,0.92);}
+  .fomo .hero-ctas{justify-content:center;margin-top:30px;opacity:1;animation:none;}
+  .fomo .btn-primary{background:var(--brown);box-shadow:none;}
+  .fomo .btn-primary:hover{background:var(--brown-2);}
 
-  /* ---------- TESSERA ---------- */
-  .tessera-section .wrap{display:grid;grid-template-columns:0.9fr 1.1fr;gap:56px;align-items:center;}
-  @media (max-width:860px){.tessera-section .wrap{grid-template-columns:1fr;}}
-
+  /* ---------- TARJETA ---------- */
+  .tarjeta-section .wrap{display:grid;grid-template-columns:0.85fr 1.15fr;gap:56px;align-items:center;}
+  @media (max-width:860px){.tarjeta-section .wrap{grid-template-columns:1fr;}}
   .card-mock{
     aspect-ratio:1.58/1;border-radius:22px;
-    background:linear-gradient(135deg,var(--espresso) 0%,#432a20 60%,var(--marsala) 100%);
-    color:var(--mascarpone);padding:26px;position:relative;overflow:hidden;
+    background:linear-gradient(135deg,var(--brown) 0%,#6b4527 100%);
+    color:var(--cream);padding:26px;position:relative;overflow:hidden;
     box-shadow:var(--shadow);
   }
   .card-mock::after{
     content:"";position:absolute;right:-30px;bottom:-30px;width:160px;height:160px;
-    border-radius:50%;background:rgba(232,184,92,0.18);
+    border-radius:50%;background:rgba(235,158,52,0.22);
   }
-  .card-mock .brand{font-family:'Fraunces',serif;font-style:italic;font-size:1.3rem;}
+  .card-mock .wordmark{font-size:1.5rem;color:var(--cream);}
   .card-mock .label{
-    font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;
-    letter-spacing:0.14em;font-size:0.72rem;color:var(--biscotto);margin-top:34px;
+    font-family:'Montserrat',sans-serif;text-transform:uppercase;
+    letter-spacing:0.14em;font-size:0.72rem;color:var(--amber);margin-top:34px;
   }
-  .card-mock .num{font-family:'Barlow Condensed',sans-serif;font-size:1.15rem;letter-spacing:0.12em;margin-top:6px;}
+  .card-mock .num{font-family:'Baloo 2',cursive;font-size:1.15rem;letter-spacing:0.12em;margin-top:6px;}
   .card-mock .holder{margin-top:20px;font-size:0.85rem;opacity:0.85;}
 
-  .tessera-copy h2{font-size:clamp(1.9rem,3.4vw,2.6rem);font-style:italic;}
-  .tessera-copy p{margin-top:16px;color:var(--cocoa-soft);font-size:1.05rem;}
-  .tessera-perks{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:12px;}
-  .tessera-perks li{
-    display:flex;gap:12px;align-items:flex-start;font-size:0.98rem;
-  }
-  .tessera-perks li::before{content:"❤";color:var(--aperol);flex:none;margin-top:2px;}
+  .tarjeta-copy p{margin-top:14px;color:var(--brown);opacity:0.85;font-size:1.05rem;}
+  .tarjeta-perks{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px;}
+  .tarjeta-perks li{display:flex;gap:12px;align-items:flex-start;font-size:0.98rem;color:var(--ink);}
+  .tarjeta-perks li::before{content:"❤";color:var(--orange);flex:none;margin-top:2px;}
 
   /* ---------- LOCATION ---------- */
-  .location{background:var(--mascarpone-2);}
+  .location{background:var(--paper);}
   .location .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;}
   @media (max-width:860px){.location .wrap{grid-template-columns:1fr;}}
-  .location h2{font-size:clamp(1.9rem,3.4vw,2.6rem);font-style:italic;}
-  .location p{margin-top:14px;color:var(--cocoa-soft);}
-  .loc-list{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:16px;}
-  .loc-list li{display:flex;gap:14px;font-size:0.98rem;}
+  .location h2{font-size:clamp(1.8rem,3.4vw,2.5rem);}
+  .location p{margin-top:14px;color:var(--brown);opacity:0.85;}
+  .loc-list{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:16px;}
+  .loc-list li{display:flex;gap:14px;font-size:0.98rem;color:var(--ink);}
   .loc-list .tag{
-    font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;
-    letter-spacing:0.08em;font-weight:700;font-size:0.75rem;color:var(--aperol);
+    font-family:'Montserrat',sans-serif;text-transform:uppercase;
+    letter-spacing:0.08em;font-weight:700;font-size:0.75rem;color:var(--orange);
     min-width:88px;
   }
   .map-card{
-    border-radius:20px;background:var(--espresso);color:var(--mascarpone);
+    border-radius:20px;background:var(--brown);color:var(--cream);
     padding:36px;aspect-ratio:4/3.2;display:flex;flex-direction:column;
     justify-content:space-between;position:relative;overflow:hidden;
   }
   .map-card::before{
     content:"";position:absolute;inset:0;
     background-image:
-      linear-gradient(rgba(251,243,231,0.06) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(251,243,231,0.06) 1px, transparent 1px);
+      linear-gradient(rgba(251,246,236,0.07) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(251,246,236,0.07) 1px, transparent 1px);
     background-size:34px 34px;
   }
   .map-pin{
     position:relative;width:46px;height:46px;border-radius:50% 50% 50% 0;
-    background:var(--aperol);transform:rotate(-45deg);
+    background:var(--orange);transform:rotate(-45deg);
     display:flex;align-items:center;justify-content:center;
   }
   .map-pin span{transform:rotate(45deg);font-size:1.1rem;}
-  .map-card .addr{position:relative;font-family:'Fraunces',serif;font-style:italic;font-size:1.3rem;}
-  .map-card .campus{position:relative;font-family:'Barlow Condensed',sans-serif;letter-spacing:0.08em;text-transform:uppercase;font-size:0.8rem;color:var(--biscotto);}
+  .map-card .addr{position:relative;font-family:'Baloo 2',cursive;font-size:1.3rem;}
+  .map-card .campus{position:relative;font-family:'Montserrat',sans-serif;letter-spacing:0.08em;text-transform:uppercase;font-size:0.8rem;color:var(--amber);}
 
   /* ---------- FINAL CTA ---------- */
-  .final-cta{background:var(--aperol);color:#fff;text-align:center;}
-  .final-cta h2{font-size:clamp(2rem,5vw,3.2rem);font-style:italic;}
-  .final-cta p{margin-top:14px;font-size:1.08rem;color:rgba(255,255,255,0.9);}
-  .final-cta .hero-ctas{justify-content:center;margin-top:30px;}
-  .final-cta .btn-primary{background:var(--espresso);}
-  .final-cta .btn-primary:hover{background:#170d0a;}
-  .final-cta .btn-ghost{border-color:rgba(255,255,255,0.6);}
-  .final-cta .btn-ghost:hover{border-color:#fff;color:#fff;}
+  .final-cta{background:var(--cream);text-align:center;}
+  .final-cta .wordmark{font-size:clamp(1.6rem,4vw,2.2rem);color:var(--brown);display:block;margin-bottom:10px;}
+  .final-cta h2{font-size:clamp(2rem,5vw,3rem);}
+  .final-cta p{margin-top:12px;font-size:1.05rem;color:var(--brown);opacity:0.85;}
+  .final-cta .hero-ctas{justify-content:center;margin-top:30px;opacity:1;animation:none;}
 
   /* ---------- FOOTER ---------- */
-  footer{background:var(--espresso);color:rgba(251,243,231,0.75);padding:48px 0 30px;}
+  footer{background:var(--brown);color:rgba(251,246,236,0.8);padding:48px 0 30px;}
   footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:flex-start;}
-  .foot-brand{font-family:'Fraunces',serif;font-style:italic;font-size:1.4rem;color:var(--mascarpone);}
-  .foot-payoff{font-family:'Barlow Condensed',sans-serif;letter-spacing:0.12em;text-transform:uppercase;color:var(--biscotto);font-size:0.82rem;margin-top:6px;}
+  .foot-brand .wordmark{font-size:1.5rem;color:var(--cream);}
+  .foot-payoff{font-family:'Caveat',cursive;font-weight:700;color:var(--amber);font-size:1.3rem;margin-top:4px;}
   .foot-links{display:flex;gap:22px;flex-wrap:wrap;}
   .foot-links a{text-decoration:none;font-size:0.9rem;}
-  .foot-links a:hover{color:var(--biscotto);}
+  .foot-links a:hover{color:var(--amber);}
   .foot-bottom{
-    margin-top:34px;padding-top:20px;border-top:1px solid var(--line-dark);
-    font-size:0.8rem;color:rgba(251,243,231,0.5);
+    margin-top:34px;padding-top:20px;border-top:1px solid rgba(251,246,236,0.16);
+    font-size:0.8rem;color:rgba(251,246,236,0.5);
   }
   .foot-bottom .wrap{justify-content:space-between;}
 
@@ -385,173 +369,231 @@
 
 <nav class="nav">
   <div class="wrap">
-    <a class="nav-mark" href="#top">TIRAMISÌ <span class="heart">❤</span></a>
-    <div class="nav-mobile-hide" style="gap:32px;align-items:center;">
-      <div class="nav-links">
-        <a href="#offerta">Offerta</a>
-        <a href="#tessera">Tessera</a>
-        <a href="#dove">Dove siamo</a>
-      </div>
-      <a class="nav-cta" href="#offerta">Scopri il sapore del mese</a>
+    <a class="nav-mark" href="#top">
+      <svg class="isotipo" viewBox="0 0 100 100" width="30" height="30" aria-hidden="true">
+        <circle class="knot" cx="20" cy="24" r="3.2"/>
+        <path class="tie" d="M20 24 C10 20 4 12 10 4 M20 24 C16 14 24 6 34 4"/>
+        <path class="bag" d="M20 26 Q35 12 50 14 Q85 30 90 66 L82 78 Q45 66 20 26 Z"/>
+        <path class="tip" d="M90 66 L82 78 L72 68 Z"/>
+        <ellipse class="drip" cx="90" cy="90" rx="6" ry="4.5" transform="rotate(20 90 90)"/>
+      </svg>
+      <span class="wordmark"><span>T</span><span>I</span><span>R</span><span>A</span><span>M</span><span>I</span><span>S</span><span>Ì</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="#menu">Menú</a>
+      <a href="#mystery">Mystery Box</a>
+      <a href="#tarjeta">Tarjeta</a>
+      <a href="#donde">Dónde estamos</a>
     </div>
+    <a class="btn btn-primary btn-sm" href="#menu">Descubre el menú</a>
   </div>
 </nav>
 
 <header class="hero" id="top">
   <div class="wrap">
     <div>
-      <p class="eyebrow hero-eyebrow">Algirós · a due passi dal campus UPV/UV</p>
-      <h1>La casa del <span class="accent">Tiramisù<svg viewBox="0 0 220 20" preserveAspectRatio="none"><path d="M2 14 C 40 4, 80 20, 120 10 S 200 2, 218 12"/></svg></span>, a due passi dal campus.</h1>
-      <p class="payoff">We <span class="heart">❤</span> Tiramisù</p>
-      <p class="sub">Vero tiramisù italiano, caffè specialty e colazione pronti in meno di 2 minuti — tra una lezione e l'altra, o quando ti va di premiarti.</p>
+      <p class="eyebrow hero-eyebrow">Algirós · a un paso del campus UPV/UV</p>
+      <h1>La casa del Tiramisù, a un paso del campus.</h1>
+      <p class="payoff script">We ❤ Tiramisù</p>
+      <p class="sub">Tiramisù italiano de verdad, café specialty y desayuno, listos en menos de 2 minutos. Entre clase y clase, o cuando te apetece un premio.</p>
       <div class="hero-ctas">
-        <a class="btn btn-primary" href="#offerta">Scopri il sapore del mese</a>
-        <a class="btn btn-ghost" href="#esperienza">Prenota la tua Mystery Box</a>
+        <a class="btn btn-primary" href="#menu">Descubre el sabor del mes</a>
+        <a class="btn btn-ghost" href="#mystery">Reserva tu Mystery Box</a>
       </div>
     </div>
     <div class="hero-visual">
-      <div class="stamp">Fatto ad<br>Algirós</div>
-      <div class="cup">
-        <p class="eyebrow" style="color:var(--biscotto);">Ogni giorno, ~2,50 €</p>
-        <h3 style="font-style:italic;font-size:1.6rem;margin-top:10px;">Un morso di Italia<br>tra una lezione<br>e l'altra.</h3>
-      </div>
+      <div class="hero-badge">Hecho<br>cada día</div>
+      <svg class="isotipo" viewBox="0 0 100 100" aria-hidden="true">
+        <circle class="knot" cx="20" cy="24" r="3.2"/>
+        <path class="tie" d="M20 24 C10 20 4 12 10 4 M20 24 C16 14 24 6 34 4"/>
+        <path class="bag" d="M20 26 Q35 12 50 14 Q85 30 90 66 L82 78 Q45 66 20 26 Z"/>
+        <path class="tip" d="M90 66 L82 78 L72 68 Z"/>
+        <ellipse class="drip" cx="90" cy="90" rx="6" ry="4.5" transform="rotate(20 90 90)"/>
+      </svg>
     </div>
   </div>
 </header>
 
-<div class="ticker-band" aria-hidden="true">
-  <div class="ticker-track">
-    <span class="ticker-item">A 5 minuti da Blasco Ibáñez, il tuo caffè ha finalmente un motivo per fermarti.</span>
-    <span class="ticker-item">2,50 € e un morso di Italia tra una lezione e l'altra.</span>
-    <span class="ticker-item">Questo mese il sapore è segreto. Lo scopri solo aprendo la Mystery Box.</span>
-    <span class="ticker-item">Settimana d'esame? Ricarica la Tessera TiramiSÌ e non pensarci più.</span>
-    <span class="ticker-item">Loro fanno colazione. Noi facciamo felicità.</span>
-    <span class="ticker-item">A 5 minuti da Blasco Ibáñez, il tuo caffè ha finalmente un motivo per fermarti.</span>
-    <span class="ticker-item">2,50 € e un morso di Italia tra una lezione e l'altra.</span>
-    <span class="ticker-item">Questo mese il sapore è segreto. Lo scopri solo aprendo la Mystery Box.</span>
-    <span class="ticker-item">Settimana d'esame? Ricarica la Tessera TiramiSÌ e non pensarci più.</span>
-    <span class="ticker-item">Loro fanno colazione. Noi facciamo felicità.</span>
+<div class="value-strip">
+  <div class="wrap">
+    <span class="value-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3c4 3 4 8 0 11-4-3-4-8 0-11Z"/><path d="M12 14v7"/></svg>
+      Recetas originales
+    </span>
+    <span class="value-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="9" cy="9" rx="3" ry="5" transform="rotate(-20 9 9)"/><path d="M9 5v8"/><ellipse cx="16" cy="14" rx="3" ry="5" transform="rotate(-20 16 14)"/><path d="M16 10v8"/></svg>
+      Caffè 100% italiano
+    </span>
+    <span class="value-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-9.5-9C1 8 3 4 7 4c2 0 4 1.2 5 3 1-1.8 3-3 5-3 4 0 6 4 4.5 8-2.5 4.5-9.5 9-9.5 9Z"/></svg>
+      Hecho con pasión
+    </span>
+    <span class="value-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M4 12h16"/></svg>
+      Para ti
+    </span>
   </div>
 </div>
 
-<section id="pilastri">
+<section id="pilares">
   <div class="wrap">
     <div class="section-head reveal">
-      <p class="eyebrow">Perché TiramiSÌ</p>
-      <h2>Non un'altra caffetteria. Una casa.</h2>
-      <p>Il caffè è il complice. Il tiramisù è il protagonista.</p>
+      <p class="eyebrow">No vendemos un dulce</p>
+      <h2>Vendemos esto</h2>
+      <p>Así lo dice nuestro propio manual de marca — y así lo servimos cada día en Algirós.</p>
     </div>
     <div class="pillars">
       <div class="pillar reveal">
-        <p class="num">01</p>
-        <h3>Tradizione italiana, senza compromessi</h3>
-        <p>Ricetta vera, mascarpone vero, niente scorciatoie. Il tiramisù che ricordi da un viaggio in Italia, servito ogni giorno ad Algirós.</p>
+        <svg class="picon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-9.5-9C1 8 3 4 7 4c2 0 4 1.2 5 3 1-1.8 3-3 5-3 4 0 6 4 4.5 8-2.5 4.5-9.5 9-9.5 9Z"/></svg>
+        <h3>Felicidad</h3>
+        <p>Un premio pequeño que te alegra el día, entre lección y lección.</p>
       </div>
       <div class="pillar reveal">
-        <p class="num">02</p>
-        <h3>Veloce come il tuo intervallo</h3>
-        <p>Ordini, ritiri, torni in aula. Formato to-go pensato per chi ha 10 minuti tra due lezioni, non un'ora da dedicare al rito del caffè.</p>
+        <svg class="picon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <h3>Una pausa</h3>
+        <p>Rápido como tu descanso: lo pides, lo ves, te lo llevas — antes de que suene el timbre.</p>
       </div>
       <div class="pillar reveal">
-        <p class="num">03</p>
-        <h3>Fatto per essere condiviso</h3>
-        <p>Mystery Box, edizioni limitate, momenti da raccontare. Non solo un dolce: qualcosa che meritava una foto.</p>
+        <svg class="picon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V7l8-4 8 4v12"/><path d="M4 19h16M9 19v-6h6v6"/></svg>
+        <h3>Un recuerdo</h3>
+        <p>El sabor de una vuelta a Italia — aunque nunca hayas ido.</p>
+      </div>
+      <div class="pillar reveal">
+        <svg class="picon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="12" r="3"/><circle cx="17" cy="6" r="3"/><circle cx="17" cy="18" r="3"/><path d="M9.6 10.5 14.4 7.5M9.6 13.5 14.4 16.5"/></svg>
+        <h3>Compartir</h3>
+        <p>Mystery Box, ediciones limitadas, momentos que merecen una foto.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="menu-section" id="offerta">
+<section class="menu-section" id="menu">
   <div class="wrap">
-    <div class="section-head reveal">
-      <p class="eyebrow">L'offerta</p>
-      <h2>Tre fasce, un solo filo conduttore</h2>
-      <p>Il tiramisù, non il caffè, è ciò che giustifica il prezzo. Scegli il momento, non solo l'ordine.</p>
-    </div>
-    <div class="tiers">
-      <div class="ticket reveal">
-        <p class="tier-num">Fascia 1</p>
-        <h3>Il Rituale</h3>
-        <p class="price">~2,50 – 3,50 €</p>
-        <p class="includes">Espresso, cortado o americano + mini tiramisù cup to-go, oppure cornetto classico.</p>
-        <p class="why">Il tuo momento quotidiano — allo stesso prezzo di un caffè qualunque, ma non è un caffè qualunque.</p>
+    <div class="menu-board reveal">
+      <div class="menu-board-head">
+        <svg class="isotipo" viewBox="0 0 100 100" aria-hidden="true">
+          <path class="tie" d="M28 34 L20 26 M28 34 L18 34 M28 34 L22 42"/>
+          <path class="bag" d="M30 32 C24 26 24 18 32 14 C40 10 48 16 50 24 L78 62 L66 74 Z"/>
+          <path class="tip" d="M62 66 L78 62 L66 74 Z"/>
+          <ellipse class="drip" cx="70" cy="82" rx="7" ry="5"/>
+        </svg>
+        <span class="wordmark"><span>T</span><span>I</span><span>R</span><span>A</span><span>M</span><span>I</span><span>S</span><span>Ì</span></span>
+        <span class="tagline-script">Tradizione italiana</span>
       </div>
-      <div class="ticket reveal">
-        <p class="tier-num">Fascia 2</p>
-        <h3>La Firma</h3>
-        <p class="price">~4,50 – 6,00 €</p>
-        <p class="includes">Cappuccino o latte specialty + tiramisù cup classico o cruasán relleno (pistacchio, Nutella, mascarpone).</p>
-        <p class="why">Il premio che ti concedi quando la giornata se lo merita davvero.</p>
-      </div>
-      <div class="ticket reveal">
-        <p class="tier-num">Fascia 3</p>
-        <h3>L'Esperienza</h3>
-        <p class="price">~9 – 25 € +</p>
-        <p class="includes">Duo o Mystery Box da condividere, Affogato TiramiSÌ, Family Box, bandejas per eventi e compleanni.</p>
-        <p class="why">Per quando il momento è troppo bello per viverlo da soli.</p>
+      <div class="menu-grid">
+        <div class="menu-col">
+          <h4>Tiramisù</h4>
+          <div class="col-rule"></div>
+          <div class="menu-line"><span class="name">Clásico</span><span class="dots"></span><span class="price">3.50</span></div>
+          <div class="menu-line"><span class="name">Nutella</span><span class="dots"></span><span class="price">4.20</span></div>
+          <div class="menu-line"><span class="name">Lotus</span><span class="dots"></span><span class="price">4.20</span></div>
+          <div class="menu-line"><span class="name">Dulce de leche</span><span class="dots"></span><span class="price">4.20</span></div>
+          <div class="menu-line"><span class="name">Pistacho</span><span class="dots"></span><span class="price">4.50</span></div>
+          <p class="menu-note">❤ Hecho cada día con ingredientes de calidad.</p>
+        </div>
+
+        <div class="menu-col mystery-card">
+          <h4>Mystery Box</h4>
+          <div class="col-rule"></div>
+          <svg class="mystery-box-icon" viewBox="0 0 100 100" aria-hidden="true">
+            <rect x="18" y="42" width="64" height="42" rx="4" fill="var(--paper)" stroke="var(--brown)" stroke-width="4"/>
+            <rect x="18" y="42" width="64" height="14" fill="var(--orange)" stroke="var(--brown)" stroke-width="4"/>
+            <text x="50" y="76" text-anchor="middle" font-family="Baloo 2, cursive" font-weight="700" font-size="30" fill="var(--orange)">?</text>
+          </svg>
+          <p class="lead">2 o 4 tiramisù a sorpresa</p>
+          <p class="hint">Déjate sorprender.</p>
+          <div class="menu-line"><span class="name">2 sabores</span><span class="dots"></span><span class="price">6.99</span></div>
+          <div class="menu-line"><span class="name">4 sabores</span><span class="dots"></span><span class="price">13.99</span></div>
+        </div>
+
+        <div class="menu-col">
+          <h4>Especial de la semana</h4>
+          <div class="col-rule"></div>
+          <div class="special-card">
+            <p style="font-size:0.9rem;color:var(--brown);">Descubre nuestro especial de esta semana. Pregunta a nuestro equipo.</p>
+            <p class="price-cap">Por solo</p>
+            <p class="price-big">4.50 €</p>
+          </div>
+          <p class="menu-note" style="margin-top:22px;">
+            <a class="btn btn-primary btn-sm" href="#mystery">Pregunta por el especial</a>
+          </p>
+        </div>
+
+        <div class="menu-col">
+          <h4>Tiramisù Lattes</h4>
+          <div class="col-rule"></div>
+          <div class="menu-line" style="font-size:0.78rem;opacity:0.7;justify-content:flex-end;gap:14px;">
+            <span style="margin-right:auto;"></span><span>Cold</span><span>Hot</span>
+          </div>
+          <div class="menu-line"><span class="name">Classic latte</span><span class="dots"></span><span class="price">3.50 · 3.90</span></div>
+          <div class="menu-line"><span class="name">Nutella latte</span><span class="dots"></span><span class="price">3.50 · 3.90</span></div>
+          <div class="menu-line"><span class="name">Lotus latte</span><span class="dots"></span><span class="price">3.50 · 3.90</span></div>
+          <div class="menu-line"><span class="name">Pistacho latte</span><span class="dots"></span><span class="price">3.50 · 3.90</span></div>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="manifesto" id="esperienza">
+<section class="manifesto">
   <div class="wrap reveal">
-    <h2>Loro fanno colazione.<br><span class="light">Noi facciamo felicità.</span></h2>
-    <p class="lead">Dieci locali ad Algirós si contendono lo stesso caffè, sugli stessi tre assi: velocità, prezzo, qualità del chicco. Nessuno ti dà un motivo per tornare ogni giorno.</p>
-    <div class="compare">
-      <div class="cell head"></div>
-      <div class="cell head">Il resto del quartiere</div>
-      <div class="cell head">TiramiSÌ</div>
-
-      <div class="cell head">Categoria</div>
-      <div class="cell them">Caffetteria / bakery</div>
-      <div class="cell us">La casa del Tiramisù</div>
-
-      <div class="cell head">Motivo di scelta</div>
-      <div class="cell them">Velocità, prezzo o qualità del chicco</div>
-      <div class="cell us">Un momento emotivo, da scoprire e condividere</div>
-
-      <div class="cell head">Meccanica di ritorno</div>
-      <div class="cell them">Nessuna</div>
-      <div class="cell us">Mystery Box + Tessera TiramiSÌ</div>
+    <p class="eyebrow">Nuestra promesa</p>
+    <h2>Cada tiramisù debe ser tan bueno que cree dependencia emocional.</h2>
+    <div class="journey">
+      <span class="step">Me alegra haber entrado.</span>
+      <span class="arrow">→</span>
+      <span class="step">¿Por qué no lo descubrí antes?</span>
+      <span class="arrow">→</span>
+      <span class="step">Quiero volver.</span>
     </div>
   </div>
 </section>
 
-<section class="tessera-section" id="tessera">
+<section class="fomo" id="mystery">
+  <div class="wrap reveal">
+    <h2>Este mes, el sabor es secreto.</h2>
+    <p>Solo lo descubres abriendo la Mystery Box.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" href="#menu">Reserva tu Mystery Box</a>
+      <a class="btn btn-ghost on-dark" href="#menu">Ver el menú completo</a>
+    </div>
+  </div>
+</section>
+
+<section class="tarjeta-section" id="tarjeta">
   <div class="wrap">
     <div class="card-mock reveal">
-      <p class="brand">TIRAMISÌ <span class="heart" style="color:var(--biscotto);">❤</span></p>
-      <p class="label">Tessera del piacere ricorrente</p>
+      <span class="wordmark">T<span>I</span><span>R</span><span>A</span><span>M</span><span>I</span><span>S</span><span>Ì</span></span>
+      <p class="label">Tarjeta del placer recurrente</p>
       <p class="num">•••• •••• •••• 10</p>
-      <p class="holder">Valida tutto l'anno accademico</p>
+      <p class="holder">Válida todo el curso académico</p>
     </div>
-    <div class="tessera-copy reveal">
-      <p class="eyebrow" style="color:var(--aperol);">Leva trasversale</p>
-      <h2>La Tessera TiramiSÌ</h2>
-      <p>Non è un abbonamento. È la tessera del piacere ricorrente — pensata per chi vive il campus tutto l'anno, non solo di tanto in tanto.</p>
-      <ul class="tessera-perks">
-        <li>10 caffè + dolce a prezzo scontato, ricaricabili quando vuoi.</li>
-        <li>Vantaggi extra nelle settimane d'esame, quando ne hai più bisogno.</li>
-        <li>Sconti dedicati nei periodi morti (luglio–settembre).</li>
+    <div class="tarjeta-copy reveal">
+      <p class="eyebrow">Para el día a día del campus</p>
+      <h2>La Tarjeta TiramiSÌ</h2>
+      <p>No es un abono. Es la tarjeta del placer recurrente — pensada para quien vive el campus todo el año, no solo de vez en cuando.</p>
+      <ul class="tarjeta-perks">
+        <li>10 cafés + dulce a precio reducido, recargable cuando quieras.</li>
+        <li>Ventajas extra en la semana de exámenes, cuando más lo necesitas.</li>
+        <li>Descuentos especiales en los meses tranquilos (julio–septiembre).</li>
       </ul>
     </div>
   </div>
 </section>
 
-<section class="location" id="dove">
+<section class="location" id="donde">
   <div class="wrap">
     <div class="reveal">
-      <p class="eyebrow" style="color:var(--aperol);">Dove siamo</p>
-      <h2>Ti aspettiamo su Blasco Ibáñez</h2>
-      <p>Nel cuore commerciale di Algirós, a due passi dagli ingressi dei campus UPV e Universitat de València.</p>
+      <p class="eyebrow">Dónde estamos</p>
+      <h2>Te esperamos en Blasco Ibáñez</h2>
+      <p>En el corazón comercial de Algirós, a un paso de los accesos a los campus UPV y Universitat de València.</p>
       <ul class="loc-list">
-        <li><span class="tag">Indirizzo</span> Avinguda de Blasco Ibáñez, Algirós, Valencia</li>
-        <li><span class="tag">Orari</span> Tutti i giorni, 7:30 – 21:00</li>
-        <li><span class="tag">A piedi</span> ~5 minuti dagli ingressi UPV / UV</li>
+        <li><span class="tag">Dirección</span> Avinguda de Blasco Ibáñez, Algirós, Valencia</li>
+        <li><span class="tag">Horario</span> Todos los días, 7:30 – 21:00</li>
+        <li><span class="tag">A pie</span> ~5 minutos desde los accesos UPV / UV</li>
       </ul>
-      <div class="hero-ctas" style="margin-top:30px;">
-        <a class="btn" style="background:var(--espresso);color:var(--mascarpone);" href="#top">Vieni a scoprirlo</a>
+      <div class="hero-ctas" style="margin-top:30px;opacity:1;animation:none;">
+        <a class="btn btn-primary" href="#top">Ven a descubrirlo</a>
       </div>
     </div>
     <div class="map-card reveal">
@@ -566,26 +608,28 @@
 
 <section class="final-cta">
   <div class="wrap reveal">
-    <h2>Il sapore del mese è segreto.</h2>
-    <p>Lo scopri solo aprendo la Mystery Box.</p>
+    <span class="wordmark"><span>T</span><span>I</span><span>R</span><span>A</span><span>M</span><span>I</span><span>S</span><span>Ì</span></span>
+    <h2>&ldquo;Tenemos que ir a TiramiSÌ.&rdquo;</h2>
+    <p>Así es como queremos que nos recuerden. Empieza tú.</p>
     <div class="hero-ctas">
-      <a class="btn btn-primary" href="#offerta">Prenota la tua Mystery Box</a>
-      <a class="btn btn-ghost" href="#tessera">Attiva la Tessera TiramiSÌ</a>
+      <a class="btn btn-primary" href="#menu">Descubre el sabor del mes</a>
+      <a class="btn btn-ghost" href="#tarjeta">Activa la Tarjeta TiramiSÌ</a>
     </div>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <div>
-      <p class="foot-brand">TIRAMISÌ</p>
-      <p class="foot-payoff">We <span class="heart">❤</span> Tiramisù</p>
+    <div class="foot-brand">
+      <span class="wordmark"><span>T</span><span>I</span><span>R</span><span>A</span><span>M</span><span>I</span><span>S</span><span>Ì</span></span>
+      <p class="foot-payoff">We ❤ Tiramisù</p>
     </div>
     <div class="foot-links">
-      <a href="#offerta">Offerta</a>
-      <a href="#tessera">Tessera</a>
-      <a href="#dove">Dove siamo</a>
-      <a href="#top">Torna su</a>
+      <a href="#menu">Menú</a>
+      <a href="#mystery">Mystery Box</a>
+      <a href="#tarjeta">Tarjeta</a>
+      <a href="#donde">Dónde estamos</a>
+      <a href="#top">Volver arriba</a>
     </div>
   </div>
   <div class="wrap foot-bottom">
